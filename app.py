@@ -1,4 +1,4 @@
-"""MeTech Kartik — links website.
+"""dev.kartikshivhare — links website.
 
 Public page (/) lists every website featured in the channel's videos,
 with live search. Admin panel (/admin) lets the channel owner add, edit
@@ -36,7 +36,7 @@ BASE_DIR = os.path.dirname(os.path.abspath(__file__))
 DATA_DIR = os.path.join(BASE_DIR, "data")
 DATA_FILE = os.path.join(DATA_DIR, "links.json")
 
-INSTAGRAM_URL = "https://www.instagram.com/metech.kartik"
+INSTAGRAM_URL = "https://www.instagram.com/dev.kartikshivhare"
 
 app = Flask(__name__)
 app.secret_key = os.environ.get("SECRET_KEY") or "dev-only-change-me"
@@ -309,8 +309,8 @@ PUBLIC_HTML = """<!doctype html>
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>MeTech Kartik — Links from the videos</title>
-<meta name="description" content="Every website and tool featured in MeTech Kartik's videos, in one place.">
+<title>dev.kartikshivhare — Links from the videos</title>
+<meta name="description" content="Every website and tool featured in dev.kartikshivhare's videos, in one place.">
 <link rel="icon" type="image/png" href="/static/logo.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -320,9 +320,9 @@ PUBLIC_HTML = """<!doctype html>
 <body>
 <header class="site">
   <div class="wrap">
-    <img class="mark" src="/static/logo.png" alt="MeTech Kartik logo">
+    <img class="mark" src="/static/logo.png" alt="dev.kartikshivhare logo">
     <div class="brand">
-      <h1>MeTech Kartik</h1>
+      <h1>dev.kartikshivhare</h1>
       <p>Tech, tools &amp; websites from the videos</p>
     </div>
     <div class="spacer"></div>
@@ -333,7 +333,7 @@ PUBLIC_HTML = """<!doctype html>
 <main class="wrap">
   <section class="hero">
     <h2>Links from the videos</h2>
-    <p>Every website, tool and resource featured in a MeTech Kartik video —
+    <p>Every website, tool and resource featured in a dev.kartikshivhare video —
        search for it here and open it in one tap.</p>
   </section>
 
@@ -373,10 +373,10 @@ PUBLIC_HTML = """<!doctype html>
 
 <footer class="site">
   <div class="wrap">
-    <span>MeTech Kartik</span>
+    <span>dev.kartikshivhare</span>
     <span>Links from the videos</span>
     <div class="spacer"></div>
-    <a href="__IG_URL__" target="_blank" rel="noopener">@metech.kartik on Instagram</a>
+    <a href="__IG_URL__" target="_blank" rel="noopener">@dev.kartikshivhare on Instagram</a>
   </div>
 </footer>
 
@@ -449,7 +449,7 @@ LOGIN_HTML = """<!doctype html>
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Admin — MeTech Kartik</title>
+<title>Admin — dev.kartikshivhare</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
 <style>__CSS__</style>
@@ -457,9 +457,9 @@ LOGIN_HTML = """<!doctype html>
 <body>
 <header class="site">
   <div class="wrap">
-    <img class="mark" src="/static/logo.png" alt="MeTech Kartik logo">
+    <img class="mark" src="/static/logo.png" alt="dev.kartikshivhare logo">
     <div class="brand">
-      <h1>MeTech Kartik</h1>
+      <h1>dev.kartikshivhare</h1>
       <p>Admin</p>
     </div>
     <div class="spacer"></div>
@@ -499,7 +499,7 @@ ADMIN_HTML = """<!doctype html>
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Admin — MeTech Kartik</title>
+<title>Admin — dev.kartikshivhare</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
 <style>__CSS__</style>
@@ -507,9 +507,9 @@ ADMIN_HTML = """<!doctype html>
 <body>
 <header class="site">
   <div class="wrap">
-    <img class="mark" src="/static/logo.png" alt="MeTech Kartik logo">
+    <img class="mark" src="/static/logo.png" alt="dev.kartikshivhare logo">
     <div class="brand">
-      <h1>MeTech Kartik</h1>
+      <h1>dev.kartikshivhare</h1>
       <p>Admin</p>
     </div>
     <div class="spacer"></div>
