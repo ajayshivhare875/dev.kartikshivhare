@@ -1,7 +1,7 @@
-# MeTech Kartik — Links
+# dev.kartikshivhare — Links
 
-The links website for the **MeTech Kartik** Instagram tech channel
-([@metech.kartik](https://www.instagram.com/metech.kartik)).
+The links website for the **dev.kartikshivhare** Instagram tech channel
+([@dev.kartikshivhare](https://www.instagram.com/dev.kartikshivhare)).
 
 Visitors get one clean page listing every website, tool and resource
 featured in the channel's videos, with a live search bar. The channel
